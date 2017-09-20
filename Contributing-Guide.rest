@@ -1,0 +1,9 @@
+Guide to Contributing
+=====================
+
+Please feel free to contribute! We're always looking for testers, bug reports, alternative implementations and new Pipelines to add to Nifty.
+
+Good Places to Start
+--------------------
+
+We're always in need of people to test Nifty. If you notice a crash, you can open an issue on the `issues page <https://github.com/mrlb05/Nifty4Gemini/issues>`_ to report it. If you're feeling adventurous you can even have a crack at fixing the issue yourself. I'd recommend `forking and cloning <https://guides.github.com/activities/forking/>`_ your own copy of the Nifty repository, installing it with pip in editable mode (`instructions in the README <https://github.com/mrlb05/Nifty4Gemini>`_), testing your changes and opening a new pull request to merge your changes upstream.
